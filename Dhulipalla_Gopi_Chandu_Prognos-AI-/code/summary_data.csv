@@ -1,5 +1,0 @@
-dataset,total_engines,critical_count,avg_rul
-test_FD001.txt,100,2,69.5874
-test_FD002.txt,259,178,28.091698841698843
-test_FD003.txt,100,46,41.297799999999995
-test_FD004.txt,248,125,38.43717741935484
